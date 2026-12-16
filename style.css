@@ -1,0 +1,412 @@
+/* =========================================================
+   Road to the North wiki: the look of every page
+   Change the colours here and the whole wiki follows.
+   ========================================================= */
+:root {
+  --paper: #f3f0e3;       /* page background */
+  --card: #fdfbf3;        /* boxes */
+  --ink: #1b2618;         /* text */
+  --muted: #67705c;       /* grey text */
+  --line: #d9d3b8;        /* thin borders */
+  --spruce: #2c5524;      /* main green, from the logo's shield */
+  --spruce-soft: #e3e8d5;
+  --sage: #a9b783;        /* the logo's spruce branches */
+  --cream: #c8c3a4;       /* the logo's border */
+  --leather: #8a5a36;     /* the sword's grip */
+  --forest-night: #0f1f0c;/* menu background */
+  --lake: #2b5d7d;        /* links */
+  --lake-soft: #e5e7d2;
+  --rust: #9c4a26;        /* bosses */
+  --rust-soft: #f4e4d9;
+  --night: #0b1620;       /* banner sky */
+  --serif: Georgia, "DejaVu Serif", serif;
+  --sans: system-ui, Ubuntu, "Noto Sans", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.6;
+}
+
+a { color: var(--lake); }
+a:hover { color: var(--spruce); }
+
+h1, h2, h3 { font-family: var(--serif); line-height: 1.25; }
+h2 {
+  margin: 2.5rem 0 0.8rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid var(--line);
+  color: var(--spruce);
+}
+h3 { margin: 1.4rem 0 0.4rem; }
+
+code {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 0.88em;
+  background: #e8e3cc;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+/* Custom emojis from Discord, sized like text */
+img.emo { width: 1.8em; height: 1.8em; vertical-align: -0.5em; }
+
+/* ---------- page layout: menu on the left, content on the right ---------- */
+.page {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  min-height: 100vh;
+}
+
+#menu {
+  background: var(--forest-night);
+  color: #d6d8c4;
+  border-right: 3px solid var(--cream);
+  padding: 1.5rem 1rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+#menu .brand {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+#menu .brand img { display: block; width: 130px; margin: 0 auto 0.6rem; filter: drop-shadow(0 4px 8px rgba(0,0,0,.5)); }
+#menu h4 {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--sage);
+  margin: 1.3rem 0 0.4rem;
+}
+#menu a.link {
+  display: block;
+  color: #d6d8c4;
+  text-decoration: none;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+}
+#menu a.link:hover { background: #1c3317; color: white; }
+#menu a.link.here { background: var(--spruce); color: white; }
+#menu .soon { display: block; padding: 0.25rem 0.6rem; color: #66704f; font-style: italic; }
+
+main {
+  padding: 2rem clamp(1rem, 4vw, 3rem) 4rem;
+  max-width: 1100px;
+}
+
+/* ---------- the banner at the top of a page ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  padding: 2.5rem 2rem 6rem;
+  color: white;
+  background: linear-gradient(180deg, var(--night) 0%, #16323a 50%, #1f3d1c 100%);
+  border: 3px solid var(--cream);
+}
+/* the northern lights: two soft, slowly moving glows */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -40% -10% 30% -10%;
+  background:
+    radial-gradient(ellipse 40% 35% at 30% 60%, rgba(94, 230, 160, 0.35), transparent 70%),
+    radial-gradient(ellipse 35% 30% at 70% 45%, rgba(120, 200, 255, 0.25), transparent 70%);
+  filter: blur(8px);
+  animation: aurora 18s ease-in-out infinite alternate;
+}
+@keyframes aurora {
+  from { transform: translateX(-6%) skewX(-8deg); }
+  to   { transform: translateX(6%) skewX(8deg); }
+}
+/* the spruce treeline along the bottom */
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 70px;
+  background: url("images/treeline.svg") repeat-x bottom / 120px 70px;
+}
+.hero > * { position: relative; z-index: 1; }   /* text above the glow */
+.hero .kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  color: var(--sage);
+}
+.hero h1 { font-size: 2.6rem; margin: 0.3rem 0; }
+.hero h1 img.emo { width: 1.4em; height: 1.4em; vertical-align: -0.25em; }
+.hero p { font-size: 1.1rem; color: #dbe7e0; max-width: 40rem; margin: 0; }
+
+/* ---------- the fact box on the right, like on Wikipedia ---------- */
+.infobox {
+  float: right;
+  width: 290px;
+  margin: 1.5rem 0 1rem 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 0.93rem;
+}
+.infobox h3 {
+  margin: 0;
+  padding: 0.6rem 1rem;
+  background: var(--spruce);
+  color: white;
+  font-size: 1rem;
+}
+.infobox dl { margin: 0; padding: 0.4rem 1rem 0.8rem; display: grid; grid-template-columns: auto 1fr; gap: 0.35rem 1rem; }
+.infobox dt { color: var(--muted); }
+.infobox dd { margin: 0; font-weight: 500; }
+
+/* ---------- boxes ---------- */
+.motto { font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--spruce); margin: 1.5rem 0 0.5rem; }
+
+.story {
+  display: flow-root;        /* stays beside the fact box instead of under it */
+  font-family: var(--serif);
+  font-style: italic;
+  background: var(--card);
+  border-left: 4px solid var(--sage);
+  border-radius: 0 10px 10px 0;
+  padding: 0.8rem 1.2rem;
+  margin: 0.8rem 0;
+}
+.story.boss { border-left-color: var(--rust); }
+
+.tip {
+  display: flow-root;        /* stays beside the fact box instead of under it */
+  background: var(--lake-soft);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  margin: 1rem 0;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.1rem 0.55rem;
+  border-radius: 99px;
+  background: var(--spruce-soft);
+  color: var(--spruce);
+  vertical-align: middle;
+}
+.tag.rust { background: var(--rust-soft); color: var(--rust); }
+
+/* ---------- the main path: numbered steps ---------- */
+ol.steps { list-style: none; counter-reset: step; padding: 0; }
+ol.steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 0.6rem 0 0.6rem 3rem;
+  border-bottom: 1px dashed var(--line);
+}
+ol.steps li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 0.55rem;
+  width: 2rem; height: 2rem;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--spruce); color: white;
+  font-weight: 700; font-family: var(--serif);
+}
+ol.steps .hint { display: block; color: var(--muted); font-size: 0.9rem; }
+
+/* ---------- creature cards ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  clear: both;
+}
+.creature {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.creature:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08); }
+.creature h3 { margin: 0 0 0.6rem; font-size: 1.15rem; }
+.creature h3 img.emo { width: 2.4em; height: 2.4em; vertical-align: -0.8em; }
+.stats { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+.stat {
+  flex: 1;
+  min-width: 55px;
+  background: var(--paper);
+  border-radius: 8px;
+  padding: 0.3rem 0.5rem;
+  text-align: center;
+}
+.stat b { display: block; font-size: 1.15rem; }
+.stat span { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.creature .drop { font-size: 0.9rem; }
+
+/* ---------- tables ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0.8rem 0 1.2rem;
+  font-size: 0.95rem;
+}
+th, td { text-align: left; padding: 0.5rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--spruce-soft); color: var(--spruce); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+tr:last-child td { border-bottom: 0; }
+td.num { text-align: right; white-space: nowrap; }
+
+/* ---------- events ---------- */
+.event { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0.9rem 1.2rem; margin: 0.8rem 0; }
+.event h3 { margin: 0 0 0.3rem; font-size: 1.05rem; }
+.event .effect { font-size: 0.92rem; color: var(--muted); margin: 0.3rem 0 0; }
+
+/* ---------- the guardian ---------- */
+.boss-card {
+  background: linear-gradient(135deg, #2a1810, #4d2c17);
+  border: 3px solid var(--leather);
+  color: #f3e6dc;
+  border-radius: 14px;
+  padding: 1.5rem 1.8rem;
+  margin-top: 1rem;
+}
+.boss-card h2 { color: white; border: 0; margin: 0 0 0.5rem; }
+.boss-card h2 img.emo { width: 2em; height: 2em; vertical-align: -0.6em; }
+.boss-card .story { background: rgba(255, 255, 255, 0.07); border-left-color: #e08a5b; color: #f3e6dc; }
+.boss-card .stat { background: rgba(255, 255, 255, 0.1); }
+.boss-card .stat span { color: #d9b9a6; }
+.boss-card code { background: rgba(255, 255, 255, 0.15); color: white; }
+.boss-card ul { padding-left: 1.2rem; }
+
+/* ---------- previous / next area ---------- */
+.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; }
+.pager a {
+  flex: 1;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+.pager a.next { text-align: right; }
+.pager a:hover { border-color: var(--spruce); }
+.pager small { display: block; color: var(--muted); }
+
+/* ---------- small screens: the menu goes on top ---------- */
+@media (max-width: 800px) {
+  .page { grid-template-columns: 1fr; }
+  #menu { position: static; height: auto; }
+  .infobox { float: none; width: auto; margin: 1.5rem 0; }
+  .hero h1 { font-size: 2rem; }
+}
+
+/* ---------- small extras used on the area pages ---------- */
+.creature .note-line { margin-top: 0.3rem; color: var(--muted); font-size: 0.85rem; }
+.small-note { font-size: 0.88rem; color: var(--muted); }
+h3 small { font-weight: normal; font-size: 0.8em; }
+td small { color: var(--muted); }
+.boss-card ul ul { margin: 0.3rem 0; }
+
+/* =========================================================
+   Front page
+   ========================================================= */
+.hero.home { text-align: center; padding: 2.5rem 2rem 6.5rem; }
+.hero.home h1 { font-size: 3rem; margin: 0.6rem 0 0.4rem; }
+.hero.home p { margin: 0 auto; }
+.home-logo {
+  width: 170px;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.55));
+}
+.hero-buttons { margin-top: 1.5rem; display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
+.button {
+  display: inline-block;
+  background: var(--cream);
+  color: var(--forest-night);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.6rem 1.3rem;
+  border-radius: 99px;
+  transition: transform 0.15s;
+}
+.button:hover { transform: translateY(-2px); color: var(--forest-night); }
+.button.ghost { background: transparent; color: white; border: 2px solid var(--cream); }
+.button.ghost:hover { color: white; }
+
+/* first steps */
+.start-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+.start-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.1rem; }
+.start-card .big { font: 700 2rem var(--serif); color: var(--sage); line-height: 1; }
+.start-card h3 { margin: 0.3rem 0 0.3rem; }
+.start-card p { margin: 0; font-size: 0.93rem; }
+
+/* the road: a line with a numbered stop for each area */
+ol.road { list-style: none; padding: 0; margin: 1.5rem 0; position: relative; }
+ol.road::before {
+  content: "";
+  position: absolute; left: 21px; top: 12px; bottom: 12px;
+  width: 4px; border-radius: 2px;
+  background: linear-gradient(var(--sage), var(--spruce) 60%, #6b2f22);
+}
+ol.road li { position: relative; padding: 0 0 1rem 64px; }
+ol.road .stop {
+  position: absolute; left: 0; top: 10px;
+  width: 46px; height: 46px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--spruce); color: white;
+  font: 700 1.05rem var(--serif);
+  border: 3px solid var(--cream);
+}
+ol.road .stop.final { background: #6b2f22; }
+.road-card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.9rem 1.2rem;
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+.road-card:hover { transform: translateX(4px); border-color: var(--spruce); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07); color: var(--ink); }
+.road-card.final { border-color: #c9a08d; }
+.road-card h3 { margin: 0 0 0.2rem; }
+.road-card p { margin: 0 0 0.4rem; color: var(--muted); }
+.road-card .guard { font-size: 0.9rem; font-weight: 600; color: var(--rust); }
+.road-card .guard img.emo { width: 1.5em; height: 1.5em; vertical-align: -0.45em; }
+
+/* people */
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 1rem; }
+.person { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem; text-align: center; }
+.person .face {
+  width: 72px; height: 72px; margin: 0 auto 0.5rem;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--spruce-soft);
+  border: 3px solid var(--cream);
+  font-size: 2rem;
+}
+.person .face img.emo { width: 48px; height: 48px; vertical-align: 0; }
+.person h3 { margin: 0 0 0.3rem; }
+.person p { margin: 0; font-size: 0.92rem; }
+.person code { display: inline-block; margin-top: 0.4rem; }
+
+.footer-note { margin-top: 3rem; text-align: center; color: var(--muted); font-size: 0.85rem; }

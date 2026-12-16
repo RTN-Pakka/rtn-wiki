@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boglands · Road to the North wiki</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+<div class="page">
+
+  <!-- The menu is drawn here by nav.js -->
+  <nav id="menu"></nav>
+
+  <main>
+
+    <!-- ===== Banner ===== -->
+    <header class="hero">
+      <div class="kicker">Area 4 of 10</div>
+      <h1><img class="emo" src="https://cdn.discordapp.com/emojis/1580647302215762101.png?size=96" alt=""> The Boglands</h1>
+      <p>Vast peat bogs, marshes, pools of dark water and strange lights in the distance.</p>
+    </header>
+
+    <!-- ===== Fact box (floats on the right) ===== -->
+    <aside class="infobox">
+      <h3>The Boglands</h3>
+      <dl>
+        <dt>Area</dt> <dd>4 of 10</dd>
+        <dt>Guardian</dt> <dd><a href="#guardian">Näkki</a>, level 18</dd>
+        <dt>Commands</dt> <dd><code>rtn dig</code> (peat spade) · <code>rtn campfire peat</code> · <code>rtn dog</code> / <code>rtn exp</code></dd>
+        <dt>Upgrades</dt> <dd><code>Elk mantle</code> · <code>Bow</code> (Ilmarinen, needs elk antlers)</dd>
+        <dt>Watch out for</dt> <dd>strange lights, and the ground itself</dd>
+        <dt>Next</dt> <dd><a href="rocky-wilderness.html">The Rocky Wilderness</a></dd>
+      </dl>
+    </aside>
+
+    <p class="motto">Peat, smoke, and a friend on four legs.</p>
+    <div class="story">The forest thins, then gives up entirely. Ahead stretches a vast, open bog: brown and green and endless, dotted with stunted pines and pools of black water that reflect nothing. The air hums with insects. Far off, a crane calls.<br><br>Somewhere out there, a pale light flickers. Then it's gone.</div>
+    <div class="tip">🌫️ <strong>Welcome to the Boglands.</strong> Melis sells a peat spade for <code>rtn dig</code>. Peat makes a hotter fire.</div>
+    <div class="tip"><strong>Your dog</strong> goes on expeditions while you do other things</div>
+
+    <!-- ===== What's special here ===== -->
+    <h2>What's special here</h2>
+    <ul>
+      <li>🐕 <strong>Your dog:</strong> you find a Finnish spitz here. Send it on expeditions with <code>rtn exp</code> while you do other things (see the table under Gathering).</li>
+    </ul>
+
+    <!-- ===== The main path ===== -->
+    <h2>The main path</h2>
+    <ol class="steps">
+      <li>Buy a <strong>peat spade</strong> from Melis
+        <span class="hint"><code>rtn buy peat spade</code>, then <code>rtn dig</code>.</span>
+      </li>
+      <li>Craft an <code>Elk mantle</code>
+        <span class="hint">Hunt elk for hides, then <code>rtn craft mantle</code>.</span>
+      </li>
+      <li>Get a <code>Bow</code> from Ilmarinen
+        <span class="hint">You need elk antlers (rare from elk), wood, pine tar and feathers: <code>rtn forge bow</code>.</span>
+      </li>
+      <li>Have <strong>3</strong> cooked meals ready for the boss
+        <span class="hint">Light a fire and cook something hearty.</span>
+      </li>
+      <li>Reach <strong>level 18</strong>
+        <span class="hint">Keep hunting, and keep away from strange lights.</span>
+      </li>
+      <li>Defeat <strong>Näkki</strong>: <code>rtn boss</code>
+        <span class="hint">Sauna, food, and remember what the old folk carried to the water.</span>
+      </li>
+    </ol>
+
+    <!-- ===== Creatures ===== -->
+    <h2>Creatures</h2>
+    <p>Each <code>rtn hunt</code> meets one of these at random.</p>
+    <div class="cards">
+
+      <div class="creature">
+        <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580499341095870516.png?size=96" alt=""> Crane</h3>
+        <div class="stats">
+          <div class="stat"><b>110</b><span>HP</span></div>
+          <div class="stat"><b>52</b><span>Attack</span></div>
+          <div class="stat"><b>20–26</b><span>mk</span></div>
+        </div>
+        <div class="drop">Drops <img class="emo" src="https://cdn.discordapp.com/emojis/1580865783385432125.png?size=96" alt=""> Feather 45%</div>
+      </div>
+
+      <div class="creature">
+        <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580314469643325621.png?size=96" alt=""> Swarm of black flies</h3>
+        <div class="stats">
+          <div class="stat"><b>75</b><span>HP</span></div>
+          <div class="stat"><b>54</b><span>Attack</span></div>
+          <div class="stat"><b>16–22</b><span>mk</span></div>
+        </div>
+        <div class="drop">Drops nothing.</div>
+        <div class="drop note-line">⚠️ 35% of fights: hurts you afterwards, 10–18 HP (antiseptics stop it)</div>
+      </div>
+
+      <div class="creature">
+        <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580307054629756928.png?size=96" alt=""> Elk</h3>
+        <div class="stats">
+          <div class="stat"><b>140</b><span>HP</span></div>
+          <div class="stat"><b>56</b><span>Attack</span></div>
+          <div class="stat"><b>24–32</b><span>mk</span></div>
+        </div>
+        <div class="drop">Drops <img class="emo" src="https://cdn.discordapp.com/emojis/1580496017189511229.png?size=96" alt=""> Elk hide 40% · <img class="emo" src="https://cdn.discordapp.com/emojis/1580647320490352720.png?size=96" alt=""> Elk antler 12%</div>
+      </div>
+
+    </div>
+
+    <!-- ===== Foraging ===== -->
+    <h2>Foraging</h2>
+    <table>
+      <tr><th>Find</th><th>Chance</th><th>Notes</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468344018960496.png?size=96" alt=""> Berries</td>
+        <td>1–3 every time</td>
+        <td>Cranberries.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647316753350746.png?size=96" alt=""> Mushrooms</td>
+        <td>15%</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark</td>
+        <td>25%</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580865783385432125.png?size=96" alt=""> Feather</td>
+        <td>5%</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647293097480283.png?size=96" alt=""> Labrador tea</td>
+        <td>7%</td>
+        <td></td>
+      </tr>
+    </table>
+
+    <!-- ===== Chopping ===== -->
+    <h2>Chopping</h2>
+    <p>Needs an <img class="emo" src="https://cdn.discordapp.com/emojis/1580477902741311518.png?size=96" alt=""> Axe. <code>rtn chop</code></p>
+    <table>
+      <tr><th>Find</th><th>Chance</th><th>Notes</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468920517791804.png?size=96" alt=""> Wood</td>
+        <td>1–3 at a time</td>
+        <td>For campfires, crafting and charcoal.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580479967362547813.png?size=96" alt=""> Taula tinder</td>
+        <td>20%</td>
+        <td>50% with a puukko. Lights campfires.</td>
+      </tr>
+      <tr>
+        <td>🐿️ Squirrel's stash</td>
+        <td>4%</td>
+        <td>1–3 berries and 5–15 mk.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647318141804645.png?size=96" alt=""> Pihka</td>
+        <td>6%</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647296847315035.png?size=96" alt=""> Pakuri</td>
+        <td>1.5%</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496022830846084.png?size=96" alt=""> Pine tar</td>
+        <td>4%</td>
+        <td>Waterproofing for boats and clothes</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647304019451924.png?size=96" alt=""> Visakoivu</td>
+        <td>0.8%</td>
+        <td></td>
+      </tr>
+    </table>
+
+    <!-- ===== Fishing ===== -->
+    <h2>Fishing</h2>
+    <p>Needs a rod. <code>rtn fish</code> · Here you catch perch, zander, vendace.</p>
+    <table>
+      <tr><th>Rod or catch</th><th>What you get</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496026090086480.png?size=96" alt=""> Basic rod</td>
+        <td>60% chance of 1 fish</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496013712695386.png?size=96" alt=""> Rod with flies</td>
+        <td>1 fish every cast, 30% chance of one more</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496015419506779.png?size=96" alt=""> Epic fishing rod</td>
+        <td>1–2 fish, 20% chance of one more</td>
+      </tr>
+    </table>
+
+    <!-- ===== Dredging ===== -->
+    <h2>Dredging</h2>
+    <p>Needs a <img class="emo" src="https://cdn.discordapp.com/emojis/1580496024458240162.png?size=96" alt=""> Boat. <code>rtn dredge</code></p>
+    <table>
+      <tr><th>Find</th><th>Chance</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580483803342700596.png?size=96" alt=""> Iron ore</td>
+        <td>0–2 every dredge</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580499880894402672.png?size=96" alt=""> Gold</td>
+        <td>10%</td>
+      </tr>
+    </table>
+
+    <!-- ===== Digging ===== -->
+    <h2>Digging</h2>
+    <p>Needs a <img class="emo" src="https://cdn.discordapp.com/emojis/1580500841163391001.png?size=96" alt=""> Peat spade. <code>rtn dig</code></p>
+    <table>
+      <tr><th>Find</th><th>Chance</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496010202054716.png?size=96" alt=""> Peat</td>
+        <td>1–2 every dig</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496012093562940.png?size=96" alt=""> Sphagnum moss</td>
+        <td>35%</td>
+      </tr>
+    </table>
+
+    <!-- ===== Dog expeditions ===== -->
+    <h2>Dog expeditions</h2>
+    <p>Once you have your dog (from the Boglands on), <code>rtn exp</code> sends it out from wherever you are. Longer trips bring more: a 4 h trip ×4.5, an 8 h trip ×10.</p>
+    <table>
+      <tr><th>Loot</th><th>Per 1 h trip</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496010202054716.png?size=96" alt=""> Peat</td>
+        <td>4–8</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496012093562940.png?size=96" alt=""> Sphagnum moss</td>
+        <td>1–3</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468344018960496.png?size=96" alt=""> Berries</td>
+        <td>4–8</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark</td>
+        <td>1–3</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580469425465991281.png?size=96" alt=""> Fish</td>
+        <td>1–3</td>
+      </tr>
+    </table>
+    <p><strong>Rare finds:</strong> <img class="emo" src="https://cdn.discordapp.com/emojis/1580647320490352720.png?size=96" alt=""> Elk antler · <img class="emo" src="https://cdn.discordapp.com/emojis/1580499880894402672.png?size=96" alt=""> Gold · <img class="emo" src="https://cdn.discordapp.com/emojis/1580647293097480283.png?size=96" alt=""> Labrador tea</p>
+
+    <!-- ===== Crafting, cooking and the smithy ===== -->
+    <h2>Crafting, cooking and the smithy</h2>
+    <h3>Crafting <small><code>rtn craft</code></small></h3>
+    <table>
+      <tr><th>Makes</th><th>Needs</th><th>Notes</th></tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580865778922553434.png?size=96" alt=""> Antiseptics</strong><br><small>Used up automatically to stop bites and drags hurting you after a fight</small></td>
+        <td>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580496012093562940.png?size=96" alt=""> Sphagnum moss<br>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580496022830846084.png?size=96" alt=""> Pine tar<br>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580647324399697950.png?size=96" alt=""> Elk mantle</strong><br><small>+24 defence</small></td>
+        <td>6 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580496017189511229.png?size=96" alt=""> Elk hide<br>10 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark<br>3 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580496022830846084.png?size=96" alt=""> Pine tar</td>
+        <td>–</td>
+      </tr>
+    </table>
+    <h3>Cooking at a campfire <small><code>rtn cook</code></small></h3>
+    <table>
+      <tr><th>Makes</th><th>Needs</th><th>Notes</th></tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580894958939013171.png?size=96" alt=""> Bog-herb fish</strong><br><small>Heals 20 HP, +10% XP for 60 min</small></td>
+        <td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580469425465991281.png?size=96" alt=""> Fish<br>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580647293097480283.png?size=96" alt=""> Labrador tea</td>
+        <td>Needs a <img class="emo" src="https://cdn.discordapp.com/emojis/1580478584638799902.png?size=96" alt=""> Puukko</td>
+      </tr>
+    </table>
+    <h3>Ilmarinen's smithy <small><code>rtn smithy</code></small></h3>
+    <table>
+      <tr><th>Makes</th><th>Needs</th><th>Notes</th></tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580647312483553330.png?size=96" alt=""> Bow</strong><br><small>+32 attack</small></td>
+        <td>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580647320490352720.png?size=96" alt=""> Elk antler<br>20 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468920517791804.png?size=96" alt=""> Wood<br>3 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580496022830846084.png?size=96" alt=""> Pine tar<br>6 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580865783385432125.png?size=96" alt=""> Feather<br>6 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark<br>700 mk</td>
+        <td>–</td>
+      </tr>
+    </table>
+
+    <!-- ===== Melis's shop ===== -->
+    <h2>Melis's shop</h2>
+    <table>
+      <tr><th>Item</th><th>Price</th><th>What it does</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580481367941058590.png?size=96" alt=""> Coffee</td>
+        <td>100 mk</td>
+        <td>Drink it with <code>rtn drink</code>: your running cooldowns get shorter.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580499343230631987.png?size=96" alt=""> Vihta</td>
+        <td>50 mk</td>
+        <td>A birch whisk for the sauna. Used automatically.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580477902741311518.png?size=96" alt=""> Axe</td>
+        <td>400 mk</td>
+        <td>Lets you chop wood with <code>rtn chop</code>.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580479213985599578.png?size=96" alt=""> Fire steel</td>
+        <td>300 mk</td>
+        <td>Lights campfires: <code>rtn campfire</code>.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496026090086480.png?size=96" alt=""> Basic rod</td>
+        <td>250 mk</td>
+        <td>Lets you fish with <code>rtn fish</code>.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580500841163391001.png?size=96" alt=""> Peat spade <span class="tag">new</span></td>
+        <td>300 mk</td>
+        <td>Lets you dig with <code>rtn dig</code>.</td>
+      </tr>
+    </table>
+
+    <!-- ===== Events ===== -->
+    <h2>Events</h2>
+    <p>Every action here has a 5% chance of an event. Choice events give you buttons.</p>
+
+    <div class="event">
+      <h3>🔥 Virvatuli <span class="tag">forage, dig, chop</span> <span class="tag">choice</span></h3>
+      <div class="story">A small blue flame hovers above the bog, just out of reach. It sways, as if waiting for you. The old people said these lights mark where treasure lies buried, or where travellers go missing.</div>
+      <p class="effect"><strong>Buttons:</strong> Follow the light · Ignore it</p>
+      <p class="effect">Follow it: 50% a treasure (40–80 mk, or gold 30% of the time), otherwise a creature ambushes you; 1.5% chance of Hiisi's horsehair. Ignore it: nothing; happens instead of your normal find. 2.5% of forages, 2.5% of digs, 5% of chops.</p>
+    </div>
+
+    <div class="event">
+      <h3>🫠 Sinking <span class="tag">forage, dig, hunt</span></h3>
+      <div class="story">The ground looks solid. It isn't. You sink to your thighs in cold, sucking mud and have to struggle out, losing <strong>8–18 HP</strong> and <strong>5–20 mk</strong> that slipped out of your pocket.</div>
+      <p class="effect">−8–18 HP (never knocks you out); −5–20 mk. 2.5% of forages, 2.5% of digs, 5% of hunts.</p>
+    </div>
+
+    <!-- ===== The guardian ===== -->
+    <section class="boss-card" id="guardian">
+      <h2><img class="emo" src="https://cdn.discordapp.com/emojis/1580894962957033472.png?size=96" alt=""> Näkki <span class="tag rust">guardian</span></h2>
+      <div class="story">A dark pool in the middle of the bog, perfectly round, perfectly still. Then the surface breaks, and something rises: long, dripping hair, fingers like roots, and eyes that have watched people drown for a thousand years.</div>
+      <div class="stats">
+        <div class="stat"><b>18</b><span>Level</span></div>
+        <div class="stat"><b>450</b><span>HP</span></div>
+        <div class="stat"><b>69</b><span>Attack</span></div>
+        <div class="stat"><b>16</b><span>Defence</span></div>
+        <div class="stat"><b>800</b><span>mk reward</span></div>
+      </div>
+      <h3>How the fight works</h3>
+      <ul>
+        <li>Every 4th turn: <strong>drags you into the water</strong>, ×1.8 damage.</li>
+        <li><strong>Throw iron:</strong> 3 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580483803342700596.png?size=96" alt=""> Iron ore makes Näkki skip its next attack (up to 2 times per fight).</li>
+        <li>You can eat up to <strong>3 cooked dishes</strong> (not berries, juice or feasts).</li>
+        <li>Sisu strike: spend 1 Sisu for ×2 damage.</li>
+        <li>Losing costs a level, and you have to wait 12 hours before trying again.</li>
+      </ul>
+      <div class="story">The old ones said: "Näkki maalle, minä veteen." And they never went near the water without a piece of iron in their pocket.</div>
+      <p>Start the fight with <code>rtn boss</code>. Win, and the road opens to the Rocky Wilderness.</p>
+    </section>
+
+    <!-- ===== Previous / next ===== -->
+    <div class="pager">
+      <a href="lake-district.html"><small>← Previous area</small>Lake District</a>
+      <a class="next" href="rocky-wilderness.html"><small>Next area →</small>Rocky Wilderness</a>
+    </div>
+
+  </main>
+</div>
+
+<!-- Draws the menu. Keep this line at the end of every page. -->
+<script src="nav.js"></script>
+</body>
+</html>

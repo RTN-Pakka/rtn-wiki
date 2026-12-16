@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forest · Road to the North wiki</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+<div class="page">
+
+  <!-- The menu is drawn here by nav.js -->
+  <nav id="menu"></nav>
+
+  <main>
+
+    <!-- ===== Banner ===== -->
+    <header class="hero">
+      <div class="kicker">Area 2 of 10</div>
+      <h1><img class="emo" src="https://cdn.discordapp.com/emojis/1580319435284021298.png?size=96" alt=""> The Forest</h1>
+      <p>Typical Finnish coniferous forest: spruce, pine, moss, fallen trees and wildlife.</p>
+    </header>
+
+    <!-- ===== Fact box (floats on the right) ===== -->
+    <aside class="infobox">
+      <h3>The Forest</h3>
+      <dl>
+        <dt>Area</dt> <dd>2 of 10</dd>
+        <dt>Guardian</dt> <dd><a href="#guardian">Ajatar</a>, level 10</dd>
+        <dt>Commands</dt> <dd><code>rtn chop</code> (axe) · <code>rtn campfire</code> (fire steel) · <code>rtn cook</code></dd>
+        <dt>Tools</dt> <dd><strong>puukko</strong>: more tinder, and needed for fish later</dd>
+        <dt>Upgrades</dt> <dd><code>Fire-hardened spear</code> → <code>Poisoned spear</code> · <code>Badger armor</code></dd>
+        <dt>Watch out for</dt> <dd>Metsänpeitto. The old folk remedies work.</dd>
+        <dt>Next</dt> <dd><a href="lake-district.html">The Lake District</a></dd>
+      </dl>
+    </aside>
+
+    <p class="motto">Wood, fire and food.</p>
+    <div class="story">Beyond the meadow, the spruces close in. The light turns green and dim, the moss swallows your footsteps, and somewhere a woodpecker hammers like a distant typewriter. Old habits.<br><br>Melis is already waiting under a root, as if she knew.</div>
+    <div class="tip">🌲 <strong>Welcome to the Forest.</strong> You can now <code>rtn chop</code> with your axe. Melis sells a fire steel for your first campfire.</div>
+
+    <!-- ===== The main path ===== -->
+    <h2>The main path</h2>
+    <ol class="steps">
+      <li>Buy a <strong>fire steel</strong> from Melis
+        <span class="hint">Save up and <code>rtn buy fire steel</code>. Meanwhile, <code>rtn chop</code> for wood and tinder.</span>
+      </li>
+      <li>Craft a <strong>puukko</strong> (<code>rtn craft puukko</code>)
+        <span class="hint">You need homestead scrap, wood and birch bark: <code>rtn craft puukko</code>.</span>
+      </li>
+      <li>Light a campfire and craft a <code>Fire-hardened spear</code>
+        <span class="hint">Gather 15 wood, <code>rtn campfire</code>, then <code>rtn craft spear</code> while it burns.</span>
+      </li>
+      <li>Craft <code>Badger armor</code> (badger hides, birch bark)
+        <span class="hint">Hunt badgers for hides and forage for bark, then <code>rtn craft badger armor</code>.</span>
+      </li>
+      <li>Upgrade to the <code>Poisoned spear</code> (adder venom)
+        <span class="hint">Hunt adders for venom, then <code>rtn craft poisoned spear</code>.</span>
+      </li>
+      <li>Have <strong>3</strong> cooked meals ready for the boss
+        <span class="hint">Forage for mushrooms, light a fire and <code>rtn cook mushroom stew</code>.</span>
+      </li>
+      <li>Reach <strong>level 10</strong>
+        <span class="hint">Keep hunting, and heal up between fights.</span>
+      </li>
+      <li>Defeat <strong>Ajatar</strong>: <code>rtn boss</code>
+        <span class="hint">Sauna first, bring your stew, then <code>rtn boss</code>.</span>
+      </li>
+    </ol>
+
+    <!-- ===== Creatures ===== -->
+    <h2>Creatures</h2>
+    <p>Each <code>rtn hunt</code> meets one of these at random.</p>
+    <div class="cards">
+
+      <div class="creature">
+        <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580316885851971725.png?size=96" alt=""> Capercaillie</h3>
+        <div class="stats">
+          <div class="stat"><b>55</b><span>HP</span></div>
+          <div class="stat"><b>23</b><span>Attack</span></div>
+          <div class="stat"><b>10–14</b><span>mk</span></div>
+        </div>
+        <div class="drop">Drops nothing.</div>
+      </div>
+
+      <div class="creature">
+        <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580305501617524787.png?size=96" alt=""> Badger</h3>
+        <div class="stats">
+          <div class="stat"><b>75</b><span>HP</span></div>
+          <div class="stat"><b>27</b><span>Attack</span></div>
+          <div class="stat"><b>12–16</b><span>mk</span></div>
+        </div>
+        <div class="drop">Drops <img class="emo" src="https://cdn.discordapp.com/emojis/1580322001791361125.png?size=96" alt=""> Badger hide 40%</div>
+      </div>
+
+      <div class="creature">
+        <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580316884232962068.png?size=96" alt=""> Adder</h3>
+        <div class="stats">
+          <div class="stat"><b>45</b><span>HP</span></div>
+          <div class="stat"><b>32</b><span>Attack</span></div>
+          <div class="stat"><b>11–15</b><span>mk</span></div>
+        </div>
+        <div class="drop">Drops <img class="emo" src="https://cdn.discordapp.com/emojis/1580471131247218688.png?size=96" alt=""> Adder venom 35%</div>
+        <div class="drop note-line">⚠️ 30% of fights: hurts you afterwards, 10–16 HP (antiseptics stop it)</div>
+      </div>
+
+    </div>
+
+    <!-- ===== Foraging ===== -->
+    <h2>Foraging</h2>
+    <table>
+      <tr><th>Find</th><th>Chance</th><th>Notes</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468344018960496.png?size=96" alt=""> Berries</td>
+        <td>2–4 every time</td>
+        <td>Blueberries and lingonberries.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647316753350746.png?size=96" alt=""> Mushrooms</td>
+        <td>25%</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark</td>
+        <td>30%</td>
+        <td></td>
+      </tr>
+    </table>
+
+    <!-- ===== Chopping ===== -->
+    <h2>Chopping</h2>
+    <p>Needs an <img class="emo" src="https://cdn.discordapp.com/emojis/1580477902741311518.png?size=96" alt=""> Axe. <code>rtn chop</code></p>
+    <table>
+      <tr><th>Find</th><th>Chance</th><th>Notes</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468920517791804.png?size=96" alt=""> Wood</td>
+        <td>1–3 at a time</td>
+        <td>For campfires, crafting and charcoal.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580479967362547813.png?size=96" alt=""> Taula tinder</td>
+        <td>20%</td>
+        <td>50% with a puukko. Lights campfires.</td>
+      </tr>
+      <tr>
+        <td>🐿️ Squirrel's stash</td>
+        <td>4%</td>
+        <td>1–3 berries and 5–15 mk.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647318141804645.png?size=96" alt=""> Pihka</td>
+        <td>6%</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647296847315035.png?size=96" alt=""> Pakuri</td>
+        <td>1.5%</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647304019451924.png?size=96" alt=""> Visakoivu</td>
+        <td>0.8%</td>
+        <td></td>
+      </tr>
+    </table>
+
+    <!-- ===== Dog expeditions ===== -->
+    <h2>Dog expeditions</h2>
+    <p>Once you have your dog (from the Boglands on), <code>rtn exp</code> sends it out from wherever you are. Longer trips bring more: a 4 h trip ×4.5, an 8 h trip ×10.</p>
+    <table>
+      <tr><th>Loot</th><th>Per 1 h trip</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468920517791804.png?size=96" alt=""> Wood</td>
+        <td>4–8</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468344018960496.png?size=96" alt=""> Berries</td>
+        <td>4–8</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark</td>
+        <td>1–3</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580647316753350746.png?size=96" alt=""> Mushrooms</td>
+        <td>1–2</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580479967362547813.png?size=96" alt=""> Taula tinder</td>
+        <td>0–1</td>
+      </tr>
+    </table>
+    <p><strong>Rare finds:</strong> <img class="emo" src="https://cdn.discordapp.com/emojis/1580471131247218688.png?size=96" alt=""> Adder venom · <img class="emo" src="https://cdn.discordapp.com/emojis/1580322001791361125.png?size=96" alt=""> Badger hide</p>
+
+    <!-- ===== Crafting, cooking and the smithy ===== -->
+    <h2>Crafting, cooking and the smithy</h2>
+    <h3>Crafting <small><code>rtn craft</code></small></h3>
+    <table>
+      <tr><th>Makes</th><th>Needs</th><th>Notes</th></tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580478584638799902.png?size=96" alt=""> Puukko</strong><br><small>A knife: more tinder when chopping, cleans fish for cooking</small></td>
+        <td>3 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580311301744492808.png?size=96" alt=""> Homestead scrap<br>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468920517791804.png?size=96" alt=""> Wood<br>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580470675724967936.png?size=96" alt=""> Fire-hardened spear</strong><br><small>+14 attack</small></td>
+        <td>15 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468920517791804.png?size=96" alt=""> Wood</td>
+        <td>At a burning campfire</td>
+      </tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580471851082326118.png?size=96" alt=""> Poisoned spear</strong><br><small>+14 attack, 30% chance of +8 poison</small></td>
+        <td>6 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580471131247218688.png?size=96" alt=""> Adder venom</td>
+        <td>Upgrades your <img class="emo" src="https://cdn.discordapp.com/emojis/1580470675724967936.png?size=96" alt=""> Fire-hardened spear</td>
+      </tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580321394573582528.png?size=96" alt=""> Badger armor</strong><br><small>+9 defence</small></td>
+        <td>5 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580322001791361125.png?size=96" alt=""> Badger hide<br>5 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580647318141804645.png?size=96" alt=""> Resin salve</strong><br><small>Heals 60 HP</small></td>
+        <td>3 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580647318141804645.png?size=96" alt=""> Pihka</td>
+        <td>–</td>
+      </tr>
+    </table>
+    <h3>Cooking at a campfire <small><code>rtn cook</code></small></h3>
+    <table>
+      <tr><th>Makes</th><th>Needs</th><th>Notes</th></tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580865768126554164.png?size=96" alt=""> Mushroom stew</strong><br><small>Heals 50 HP</small></td>
+        <td>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580647316753350746.png?size=96" alt=""> Mushrooms</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580647305743302787.png?size=96" alt=""> Berry juice</strong><br><small>Heals 55 HP</small></td>
+        <td>4 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468344018960496.png?size=96" alt=""> Berries</td>
+        <td>–</td>
+      </tr>
+      <tr>
+        <td><strong><img class="emo" src="https://cdn.discordapp.com/emojis/1580865769791557662.png?size=96" alt=""> Chaga tea</strong><br><small>+1 Sisu, heals 10 HP</small></td>
+        <td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580647296847315035.png?size=96" alt=""> Pakuri</td>
+        <td>–</td>
+      </tr>
+    </table>
+
+    <!-- ===== Melis's shop ===== -->
+    <h2>Melis's shop</h2>
+    <table>
+      <tr><th>Item</th><th>Price</th><th>What it does</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580481367941058590.png?size=96" alt=""> Coffee</td>
+        <td>100 mk</td>
+        <td>Drink it with <code>rtn drink</code>: your running cooldowns get shorter.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580499343230631987.png?size=96" alt=""> Vihta</td>
+        <td>50 mk</td>
+        <td>A birch whisk for the sauna. Used automatically.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580477902741311518.png?size=96" alt=""> Axe</td>
+        <td>400 mk</td>
+        <td>Lets you chop wood with <code>rtn chop</code>.</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580479213985599578.png?size=96" alt=""> Fire steel <span class="tag">new</span></td>
+        <td>300 mk</td>
+        <td>Lights campfires: <code>rtn campfire</code>.</td>
+      </tr>
+    </table>
+
+    <!-- ===== Events ===== -->
+    <h2>Events</h2>
+    <p>Every action here has a 5% chance of an event. Choice events give you buttons.</p>
+
+    <div class="event">
+      <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580319435284021298.png?size=96" alt=""> Metsänpeitto <span class="tag">forage, chop</span> <span class="tag">choice</span></h3>
+      <div class="story">The trees look... different. You've passed that stump before. Twice. The moss, the light, the silence: everything is wrong. The forest has covered you.</div>
+      <p class="effect"><strong>Right answers:</strong> Turn your clothes inside out · Swap your shoes to the wrong feet · Look backwards between your legs<br><strong>Wrong answers:</strong> Keep walking · Climb a tree to look around · Follow the sound of running water</p>
+      <p class="effect">A right answer gives +20–40 mk; a wrong one sends you back to the previous area; happens instead of your normal find. 1.2% of forages, 1.7% of chops.</p>
+    </div>
+
+    <div class="event">
+      <h3>🌳 Hollow tree <span class="tag">forage, chop</span></h3>
+      <div class="story">An old hollow birch has fallen over. Its bark peels off in perfect sheets. <strong>+3 Birch bark</strong></div>
+      <p class="effect">+3 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468345927368715.png?size=96" alt=""> Birch bark. 1.2% of forages, 1.7% of chops.</p>
+    </div>
+
+    <div class="event">
+      <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580575407214690344.png?size=96" alt=""> Squirrel attack <span class="tag">hunt, forage, chop</span></h3>
+      <div class="story">Something hits you on the head. Then again. A squirrel is throwing spruce cones at you from a branch, chattering furiously. <strong>−3–8 HP</strong></div>
+      <p class="effect">−3–8 HP (never knocks you out). 5% of hunts, 1.2% of forages, 1.7% of chops.</p>
+    </div>
+
+    <div class="event">
+      <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580468344018960496.png?size=96" alt=""> Berry jackpot <span class="tag">forage</span></h3>
+      <div class="story">You stumble into a clearing that is completely blue with berries. <strong>+5 Berries</strong></div>
+      <p class="effect">+5 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580468344018960496.png?size=96" alt=""> Berries. 1.2% of forages.</p>
+    </div>
+
+    <!-- ===== The guardian ===== -->
+    <section class="boss-card" id="guardian">
+      <h2><img class="emo" src="https://cdn.discordapp.com/emojis/1580319437188374589.png?size=96" alt=""> Ajatar <span class="tag rust">guardian</span></h2>
+      <div class="story">The forest goes silent. Even the adders have slithered away. Between the spruces, something long and pale uncoils, and a woman's face turns towards you, with eyes like a snake's.<br><br>"Another one walking north... Go back, little city-dweller."</div>
+      <div class="stats">
+        <div class="stat"><b>10</b><span>Level</span></div>
+        <div class="stat"><b>265</b><span>HP</span></div>
+        <div class="stat"><b>36</b><span>Attack</span></div>
+        <div class="stat"><b>8</b><span>Defence</span></div>
+        <div class="stat"><b>400</b><span>mk reward</span></div>
+      </div>
+      <h3>How the fight works</h3>
+      <ul>
+        <li>Every 3rd turn: <strong>venomous bite</strong>, ×1.3 damage, then poison: 5 damage a turn for 3 turns.</li>
+        <li>You can eat up to <strong>3 cooked dishes</strong> (not berries, juice or feasts).</li>
+        <li>Sisu strike: spend 1 Sisu for ×2 damage.</li>
+        <li>Losing costs a level, and you have to wait 12 hours before trying again.</li>
+      </ul>
+      <div class="story">Ajatar's bite is venomous. A warm meal from the campfire might keep you on your feet.</div>
+      <p>Start the fight with <code>rtn boss</code>. Win, and the road opens to the Lake District.</p>
+    </section>
+
+    <!-- ===== Previous / next ===== -->
+    <div class="pager">
+      <a href="hinterlands.html"><small>← Previous area</small>Hinterlands</a>
+      <a class="next" href="lake-district.html"><small>Next area →</small>Lake District</a>
+    </div>
+
+  </main>
+</div>
+
+<!-- Draws the menu. Keep this line at the end of every page. -->
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Road to the North wiki</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+<div class="page">
+
+  <!-- The menu is drawn here by nav.js -->
+  <nav id="menu"></nav>
+
+  <main>
+
+    <!-- ===== Big banner with the logo ===== -->
+    <header class="hero home">
+      <img class="home-logo" src="images/logo.png" alt="Road to the North logo">
+      <h1>Road to the North</h1>
+      <p>A Discord RPG in the Finnish wilderness. Leave the city behind, walk north through forests, lakes and bogs,
+        and meet the beings of the old songs, all the way to Pohjola.</p>
+      <div class="hero-buttons">
+        <a class="button" href="hinterlands.html">Start the journey →</a>
+        <a class="button ghost" href="#road">See the road</a>
+      </div>
+    </header>
+
+    <!-- ===== The story begins ===== -->
+    <h2>How it begins</h2>
+    <div class="story">
+      Another Monday. Another meeting that could have been an email.<br><br>
+      You close your laptop, leave the city behind and drive north until the roads run out.
+      Your phone shows no signal. Your office shoes are already wet.<br><br>
+      At the edge of the forest stands an abandoned homestead, with an old smoke sauna by the meadow.
+      Somewhere in the trees, something watches you.<br><br>
+      You pick up a stick. It's a start.
+    </div>
+
+    <!-- ===== First steps ===== -->
+    <h2>Your first steps</h2>
+    <div class="start-grid">
+      <div class="start-card">
+        <span class="big">1</span>
+        <h3>Start</h3>
+        <p>Type <code>rtn start</code> in the game channel. You begin in the Hinterlands with a stick and your office clothes.</p>
+      </div>
+      <div class="start-card">
+        <span class="big">2</span>
+        <h3>Hunt and forage</h3>
+        <p><code>rtn hunt</code> and <code>rtn forage</code> every minute or so. Eat berries with <code>rtn eat</code> when you're hurt.</p>
+      </div>
+      <div class="start-card">
+        <span class="big">3</span>
+        <h3>Follow the guide</h3>
+        <p><code>rtn guide</code> tells you what to do next in every area, step by step.</p>
+      </div>
+      <div class="start-card">
+        <span class="big">4</span>
+        <h3>Ask for help</h3>
+        <p><code>rtn help</code> lists every command. Every command also works as a slash command, like <code>/hunt</code>.</p>
+      </div>
+    </div>
+
+    <!-- ===== The road north: one stop per area ===== -->
+    <h2 id="road">The road north</h2>
+    <p>Ten areas, each with its own guardian. Beat the guardian to open the road to the next one.</p>
+
+    <ol class="road">
+      <li>
+        <span class="stop">1</span>
+        <a class="road-card" href="hinterlands.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580314735461798022.png?size=96" alt="🌾"> The Hinterlands</h3>
+          <p>Forest edges, meadows, old farms and abandoned homesteads.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1580309629030891793.png?size=96" alt=""> Riihitonttu · level 5</span>
+        </a>
+      </li>
+      <li>
+        <span class="stop">2</span>
+        <a class="road-card" href="forest.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580319435284021298.png?size=96" alt="🌲"> The Forest</h3>
+          <p>Typical Finnish coniferous forest: spruce, pine, moss, fallen trees and wildlife.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1580319437188374589.png?size=96" alt=""> Ajatar · level 10</span>
+        </a>
+      </li>
+      <li>
+        <span class="stop">3</span>
+        <a class="road-card" href="lake-district.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580321396888961085.png?size=96" alt="🏞️"> The Lake District</h3>
+          <p>Lakes, islands, rocky shores and deep waters.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1580321398734323763.png?size=96" alt=""> Giant pike · level 14</span>
+        </a>
+      </li>
+      <li>
+        <span class="stop">4</span>
+        <a class="road-card" href="boglands.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1580647302215762101.png?size=96" alt="🌫️"> The Boglands</h3>
+          <p>Vast peat bogs, marshes, pools of dark water and strange lights in the distance.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1580894962957033472.png?size=96" alt=""> Näkki · level 18</span>
+        </a>
+      </li>
+      <li>
+        <span class="stop">5</span>
+        <a class="road-card" href="rocky-wilderness.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1582647608198037655.png?size=96" alt="🪨"> The Rocky Wilderness</h3>
+          <p>Rocky hills, ravines, caves and enormous boulder fields.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1580894956795727983.png?size=96" alt=""> Troll King · level 22</span>
+        </a>
+      </li>
+      <li>
+        <span class="stop">6</span>
+        <a class="road-card" href="rapids.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1582647587125858314.png?size=96" alt="🌊"> The Rapids</h3>
+          <p>Fast-flowing rivers, waterfalls, boulders and deep pools.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1582647599029031013.png?size=96" alt=""> Ahti · level 26</span>
+        </a>
+      </li>
+      <li>
+        <span class="stop">7</span>
+        <a class="road-card" href="ancient-forest.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1582647597204508762.png?size=96" alt="🌳"> The Ancient Forest</h3>
+          <p>Ancient pines grey with beard lichen, old offering places and graves. Old Mona lives here.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1582647582000291940.png?size=96" alt=""> Tapio · level 30</span>
+        </a>
+      </li>
+      <li>
+        <span class="stop">8</span>
+        <a class="road-card" href="fells.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1582647588979605537.png?size=96" alt="🏔️"> The Fells</h3>
+          <p>Bare, rolling fells above the treeline: dwarf birch, reindeer lichen, wind, and the long view north.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1582647580213518537.png?size=96" alt=""> Stallo · level 34</span>
+        </a>
+      </li>
+      <li>
+        <span class="stop">9</span>
+        <a class="road-card" href="frozen-north.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1582647623725088819.png?size=96" alt="❄️"> The Frozen North</h3>
+          <p>Endless snow under a low, pale sun. Pakkanen, the Frost, holds this land, and the cold bites through everything.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1582647595547754666.png?size=96" alt=""> Pakkanen · level 38</span>
+        </a>
+      </li>
+      <li>
+        <span class="stop final">10</span>
+        <a class="road-card final" href="pohjola.html">
+          <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1582647621363961997.png?size=96" alt="🌌"> Pohjola</h3>
+          <p>The dark north of the old songs, under a red sky. Louhi's land, where every being of the songs still walks.</p>
+          <span class="guard"><img class="emo" src="https://cdn.discordapp.com/emojis/1582647583753637998.png?size=96" alt=""> Hiisi's elk · level 42 · the first trial</span>
+        </a>
+      </li>
+    </ol>
+
+    <!-- ===== People you meet ===== -->
+    <h2>Who you meet on the way</h2>
+    <div class="people">
+      <div class="person">
+        <div class="face"><img class="emo" src="https://cdn.discordapp.com/emojis/1582686674130042960.png?size=96" alt=🛒></div>
+        <h3>Melis</h3>
+        <p>Sells coffee, tools and more, and buys what you find. Somehow she's always one step ahead of you.
+          <code>rtn shop</code></p>
+      </div>
+      <div class="person">
+        <div class="face"><img class="emo" src="https://cdn.discordapp.com/emojis/1580575415079149758.png?size=96" alt="⚒️"></div>
+        <h3>Ilmarinen</h3>
+        <p>The smith of the old songs. He turns up once you build a boat in the Lake District and forges your best gear.
+          <code>rtn smithy</code></p>
+      </div>
+      <div class="person">
+        <div class="face"><img class="emo" src="https://cdn.discordapp.com/emojis/1580485050108088340.png?size=96" alt="🐕"></div>
+        <h3>Your dog</h3>
+        <p>A Finnish spitz you find in the Boglands. Send it on expeditions while you do other things, and it brings back loot.
+          <code>rtn exp</code></p>
+      </div>
+      <div class="person">
+        <div class="face"><img class="emo" src="https://cdn.discordapp.com/emojis/1580865794894463087.png?size=96" alt="🪶"></div>
+        <h3>Chibi</h3>
+        <p>A hermit in a cave in the Rocky Wilderness. Do her tasks to earn her trust, and she teaches you skills.
+          <code>rtn chibi</code></p>
+      </div>
+      <div class="person">
+        <div class="face"><img class="emo" src="https://cdn.discordapp.com/emojis/1580865764770975764.png?size=96" alt="🧙"></div>
+        <h3>Old Mona</h3>
+        <p>The tietäjä of the Ancient Forest. Bring her the right bits and pieces, and she teaches you spells.
+          <code>rtn mona</code></p>
+      </div>
+    </div>
+
+    <p class="footer-note">Made for the players of Road to the North. Numbers are from game version 10.4.</p>
+
+  </main>
+</div>
+
+<!-- Draws the menu. Keep this line at the end of every page. -->
+<script src="nav.js"></script>
+</body>
+</html>
