@@ -6,7 +6,7 @@
 //  Lines with "" as the file name show as "coming soon".
 //
 //  After changing this file or style.css, raise the number in
-//  "nav.js?v=2" and "style.css?v=2" on every page (v=3, v=4...),
+//  "nav.js?v=3" and "style.css?v=3" on every page (v=4, v=5...),
 //  or visitors' browsers may keep showing the old menu and look.
 // =========================================================
 const MENU = [
@@ -15,6 +15,7 @@ const MENU = [
   ]},
   { heading: "Events", links: [
     ["christmas.html", "🎅 Christmas"],
+    ["fishing-contest.html", "🏆 Fishing contest"],
   ]},
   { heading: "The road north", links: [
     ["hinterlands.html", "1 · Hinterlands"],
