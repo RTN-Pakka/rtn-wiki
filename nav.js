@@ -4,6 +4,10 @@
 //
 //  Each line is [file name, text in the menu].
 //  Lines with "" as the file name show as "coming soon".
+//
+//  After changing this file or style.css, raise the number in
+//  "nav.js?v=2" and "style.css?v=2" on every page (v=3, v=4...),
+//  or visitors' browsers may keep showing the old menu and look.
 // =========================================================
 const MENU = [
   { heading: "Start", links: [
