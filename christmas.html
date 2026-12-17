@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christmas: Joulupukki's reindeer · Road to the North wiki</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+<div class="page">
+
+  <!-- The menu is drawn here by nav.js -->
+  <nav id="menu"></nav>
+
+  <main>
+
+    <!-- ===== Banner ===== -->
+    <header class="hero xmas">
+      <div class="kicker">Event · 17–31 December 2026</div>
+      <h1><img class="emo" src="https://cdn.discordapp.com/emojis/1582727178439893152.png?size=96" alt=""> Joulupukki's reindeer</h1>
+      <p>Joulupukki's reindeer have run off from Korvatunturi and scattered along the road north.
+        Find them, take their bells home, and earn a pair of antlers of your own.</p>
+    </header>
+
+    <!-- ===== Fact box (floats on the right) ===== -->
+    <aside class="infobox">
+      <h3>Christmas event</h3>
+      <dl>
+        <dt>Starts</dt> <dd>17 December, 00:00 UTC</dd>
+        <dt>Ends</dt> <dd>31 December, 23:59 UTC</dd>
+        <dt>Where</dt> <dd>Every area</dd>
+        <dt>Commands</dt> <dd><code>rtn joulupukki</code> (or <code>rtn santa</code>), <code>rtn skin</code></dd>
+        <dt>Collect</dt> <dd><img class="emo" src="https://cdn.discordapp.com/emojis/1582727176464371782.png?size=96" alt=""> Reindeer bells</dd>
+        <dt>Reward</dt> <dd><img class="emo" src="https://cdn.discordapp.com/emojis/1582728018185551904.png?size=96" alt=""> Xmas Antlers at 9 bells</dd>
+        <dt>Together</dt> <dd>30 bells: +25% XP for everyone</dd>
+      </dl>
+    </aside>
+
+    <p class="motto">Be gentle with them. Christmas is coming.</p>
+    <div class="story">A round old man in a red coat sits on a sled at the edge of the trees, counting reindeer on his fingers and frowning.<br><br>
+      "<strong>Ho ho... no.</strong> Half my team has run off, and Christmas is coming! If you see a reindeer with a bell on its harness,
+      be gentle with it. Bring me the bells and I'll know they're safe."</div>
+    <p>The event is open to everyone, wherever you are on the road. You don't need to reach the Fells or have any special gear:
+      just keep hunting, foraging and chopping as you normally would, and watch out for reindeer.</p>
+    <div class="tip">💡 Bells and the Xmas Antlers are kept when you start a new journey, so a new journey costs you nothing here.</div>
+
+    <!-- ===== How it works ===== -->
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>Hunt, forage and chop as usual: <code>rtn hunt</code>, <code>rtn forage</code>, <code>rtn chop</code>
+        <span class="hint">Each one has a <strong>3% chance</strong> that a runaway reindeer turns up after your normal result, in any area.</span>
+      </li>
+      <li>Approach the reindeer gently
+        <span class="hint">You get three buttons. Two are gentle and one scares it off. Pick a gentle one to get its <strong>reindeer bell</strong>.</span>
+      </li>
+      <li>Hand your bells to Joulupukki: <code>rtn joulupukki</code>
+        <span class="hint">He takes every bell you carry, and shows your own count and the server's sleigh team.</span>
+      </li>
+      <li>Hand in <strong>9 bells</strong> in total
+        <span class="hint">Rudolf and the eight. Joulupukki gives you the <strong>Xmas Antlers</strong>.</span>
+      </li>
+      <li>Wear your new look: <code>rtn skin christmas</code>
+        <span class="hint">Your <code>rtn profile</code> becomes a Christmas picture card. <code>rtn skin off</code> goes back to the normal one.</span>
+      </li>
+    </ol>
+
+    <!-- ===== The runaway reindeer ===== -->
+    <h2>The runaway reindeer</h2>
+    <div class="event">
+      <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1581972224578027640.png?size=96" alt=""> A runaway reindeer <span class="tag">hunt, forage, chop</span></h3>
+      <div class="story">A reindeer steps out from behind the trees, a red harness on its back and a little brass bell at its neck.
+        One of Joulupukki's! It must have run off from Korvatunturi. It eyes you, ready to bolt.</div>
+      <p class="effect">3% of hunts, forages and chops, in every area. It only turns up on an action that worked,
+        never when you're knocked out or the action failed. Only you can press the buttons.</p>
+    </div>
+
+    <p>You get three choices, in a random order: two of the gentle ones and one of the wrong ones.</p>
+    <table>
+      <tr><th>Choice</th><th>What happens</th></tr>
+      <tr>
+        <td>✅ Ring a little bell and wait<br>✅ Hold out a crust of bread<br>✅ Hum a slow tune and stand still</td>
+        <td>The reindeer lets you take its bell, then trots off home.
+          You get <strong>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1582727176464371782.png?size=96" alt=""> Reindeer bell</strong>,
+          plus about <strong>one hunt's worth of XP and markka</strong> for the area you're in.</td>
+      </tr>
+      <tr>
+        <td>❌ Sneak up and grab its harness<br>❌ Run at it, waving your arms</td>
+        <td>The reindeer bolts and kicks you on its way out: <strong>−5 to 10% of your max HP</strong>.
+          The kick never knocks you out. No bell.</td>
+      </tr>
+      <tr>
+        <td>⏳ No choice in 2 minutes</td>
+        <td>The reindeer loses interest and wanders off. No bell, no harm done.</td>
+      </tr>
+    </table>
+    <p class="small-note">The XP and markka from a caught reindeer get all your usual bonuses: journey bonus, amulets, spells and Christmas spirit.</p>
+
+    <!-- ===== Joulupukki ===== -->
+    <h2>Joulupukki</h2>
+    <div class="people">
+      <div class="person">
+        <div class="face"><img class="emo" src="https://cdn.discordapp.com/emojis/1582727178439893152.png?size=96" alt="🎅"></div>
+        <h3>Joulupukki</h3>
+        <p>Waits at the edge of the trees for his reindeer, wherever you are.
+          <code>rtn joulupukki</code></p>
+      </div>
+    </div>
+    <p><code>rtn joulupukki</code> (also <code>rtn santa</code>, <code>rtn joulu</code>, <code>rtn christmas</code>, <code>rtn reindeer</code>, or <code>/joulupukki</code>) does three things:</p>
+    <ul>
+      <li>Hands over <strong>every bell you're carrying</strong>, all at once.</li>
+      <li>Shows how many bells <strong>you</strong> have handed in so far, out of 9.</li>
+      <li>Shows the server's <strong>sleigh team</strong> meter and when the event ends.</li>
+    </ul>
+    <p>Bells you haven't handed in yet stay in your inventory, even over a new journey. Hand them in before the event ends:
+      once it's over, Joulupukki has gone home to Korvatunturi.</p>
+
+    <!-- ===== Rewards ===== -->
+    <h2>Rewards</h2>
+
+    <h3><img class="emo" src="https://cdn.discordapp.com/emojis/1582728018185551904.png?size=96" alt=""> Xmas Antlers <small>9 bells from you</small></h3>
+    <div class="story">"That's all nine of mine you've found! Here, these are for you. Now every reindeer on the road will know you're a friend."</div>
+    <table>
+      <tr><th>You get</th><th>What it does</th></tr>
+      <tr>
+        <td><strong>+5% luck</strong></td>
+        <td>Just for having the antlers, on every journey. They are never used up.</td>
+      </tr>
+      <tr>
+        <td>The title <strong>Antler Enthusiast</strong></td>
+        <td>Shown on your <code>rtn profile</code>, under your name.</td>
+      </tr>
+      <tr>
+        <td>The <strong>Christmas profile skin</strong></td>
+        <td>Turns your <code>rtn profile</code> into a picture card with the Christmas picture below. Use it with <code>rtn skin christmas</code>.</td>
+      </tr>
+    </table>
+    <p>The antlers are yours for good: they stay after the event ends and over every new journey.
+      You can only get one pair, but bells you hand in after your nine still help the sleigh team.</p>
+
+    <h3>🛷 The sleigh team <small>30 bells from everyone</small></h3>
+    <p>Every bell anyone on the server hands in goes into one shared meter. When it reaches <strong>30 bells</strong>,
+      the team is home and <strong>everyone</strong> gets <strong>Christmas spirit: +25% XP</strong> until the event ends.
+      With four players that's about 8 bells each.</p>
+    <div class="story">"The whole team is home! Hyvää joulua to every one of you!"</div>
+    <p class="small-note">Christmas spirit shows in <code>rtn buffs</code> with the time left. It stacks with your other XP bonuses.</p>
+
+    <!-- ===== Profile skin ===== -->
+    <h2>The Christmas profile skin</h2>
+    <p>Profile skins are new in this version: they turn <code>rtn profile</code> into a picture card. Each one is earned, and
+      the Christmas skin is the first. You own it as long as you have the Xmas Antlers.</p>
+    <img class="skin-picture" src="banners/banner_xmas.jpg" alt="The Christmas skin: a snowy night, a red cabin and Joulupukki's sleigh crossing the hills">
+    <table>
+      <tr><th>Command</th><th>What it does</th></tr>
+      <tr><td><code>rtn skin</code></td><td>Lists the skins you've earned and which one is in use.</td></tr>
+      <tr><td><code>rtn skin christmas</code></td><td>Uses the Christmas skin. <code>xmas</code>, <code>joulu</code> and <code>santa</code> work too.</td></tr>
+      <tr><td><code>rtn skin off</code></td><td>Back to the normal profile. The skin stays yours.</td></tr>
+    </table>
+
+    <!-- ===== Questions ===== -->
+    <h2>Good to know</h2>
+    <ul>
+      <li><strong>Can I find reindeer in the Hinterlands?</strong> Yes. They turn up in every area, at the same 3% chance.</li>
+      <li><strong>Does fishing, digging or a dog expedition find reindeer?</strong> No, only hunting, foraging and chopping.</li>
+      <li><strong>Do I need an axe?</strong> No. Chopping is just one more chance. Hunting and foraging work just as well.</li>
+      <li><strong>What if I start a new journey?</strong> Your bells, your handed-in count and your antlers all stay.</li>
+      <li><strong>What happens after 31 December?</strong> Reindeer stop turning up and Joulupukki goes home. You keep your antlers, the title and the skin. Christmas spirit ends with the event.</li>
+    </ul>
+    <p>In the game, <code>rtn help christmas</code> shows a short version of this page.</p>
+    <p style="font-family: var(--serif); font-size: 1.2rem;">Hyvää joulua! 🎄</p>
+
+    <!-- ===== Previous / next ===== -->
+    <div class="pager">
+      <a href="index.html"><small>← Back</small>Front page</a>
+      <a class="next" href="hinterlands.html"><small>The road north →</small>Hinterlands</a>
+    </div>
+
+  </main>
+</div>
+
+<!-- Draws the menu. Keep this line at the end of every page. -->
+<script src="nav.js"></script>
+</body>
+</html>
