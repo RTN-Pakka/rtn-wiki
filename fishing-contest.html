@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly fishing contest · Road to the North wiki</title>
+  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+<div class="page">
+
+  <!-- The menu is drawn here by nav.js -->
+  <nav id="menu"></nav>
+
+  <main>
+
+    <!-- ===== Banner ===== -->
+    <header class="hero">
+      <div class="kicker">Every week · Monday to Sunday</div>
+      <h1>🏆 The weekly fishing contest</h1>
+      <p>One fish a week, one leaderboard, one trophy. Cast your line anywhere on the road north
+        and hope the heaviest one bites for you.</p>
+    </header>
+
+    <!-- ===== Fact box (floats on the right) ===== -->
+    <aside class="infobox">
+      <h3>Fishing contest</h3>
+      <dl>
+        <dt>Runs</dt> <dd>Monday 00:00 to Sunday 23:59 UTC, every week</dd>
+        <dt>Where</dt> <dd>Every area with fishing, from the <a href="lake-district.html">Lake District</a> on</dd>
+        <dt>Needs</dt> <dd>A fishing rod</dd>
+        <dt>Commands</dt> <dd><code>rtn fish</code>, <code>rtn contest</code></dd>
+        <dt>Winner</dt> <dd>The heaviest single fish of the week</dd>
+        <dt>Prizes</dt> <dd>Top 3: 3, 2 and 1 prize draws. 1st also gets a 🏆 trophy</dd>
+        <dt>Title</dt> <dd>Master Angler, for your first win</dd>
+      </dl>
+    </aside>
+
+    <p class="motto">The big one won't catch itself.</p>
+    <p>Every week has its own contest fish: salmon one week, pike the next, and so on. Every time you fish and catch something,
+      you also land one of that week's contest fish, and the game weighs it. Your heaviest fish of the week is your entry.
+      When the week ends, the three heaviest fish on the server win prizes.</p>
+    <div class="tip">💡 The weight is pure luck. A level 10 player in the Lake District has exactly the same chance of a record fish
+      as someone in Pohjola. What counts is how many times you cast.</div>
+
+    <!-- ===== How it works ===== -->
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>Get a fishing rod and reach the Lake District
+        <span class="hint">Melis sells a <strong>basic rod</strong> from the Lake District on: <code>rtn buy rod</code>. There's no fishing in the Hinterlands or the Forest.</span>
+      </li>
+      <li>Fish as usual: <code>rtn fish</code>
+        <span class="hint">Every cast that catches something also lands one contest fish. The bot tells you its weight, and whether it's your best this week.</span>
+      </li>
+      <li>Check the standings: <code>rtn contest</code>
+        <span class="hint">This week's fish, the top 5, your own best and how many casts you've made, and the time left.</span>
+      </li>
+      <li>Keep casting until Sunday 23:59 UTC
+        <span class="hint">Only your single heaviest fish counts. A light fish never lowers your best.</span>
+      </li>
+      <li>Results come on Monday
+        <span class="hint">Just after midnight UTC the week is settled, prizes go straight into the winners' inventories, and the next contest starts.</span>
+      </li>
+    </ol>
+
+    <!-- ===== Casting ===== -->
+    <h2>Every cast counts</h2>
+    <p>The contest fish comes with every <code>rtn fish</code> that catches anything. A cast that catches nothing still counts as a cast,
+      but lands no contest fish. Your rod changes how often that happens, and the Epic rod gives a small extra edge:</p>
+    <table>
+      <tr><th>Rod</th><th>Casts that land a contest fish</th><th>Contest weight</th></tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496026090086480.png?size=96" alt=""> Basic rod</td>
+        <td>60%<br><small>a bit more in the Rapids and Fells, where salmon also bite</small></td>
+        <td>normal</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496013712695386.png?size=96" alt=""> Rod with flies</td>
+        <td>every cast</td>
+        <td>normal</td>
+      </tr>
+      <tr>
+        <td><img class="emo" src="https://cdn.discordapp.com/emojis/1580496015419506779.png?size=96" alt=""> Epic fishing rod</td>
+        <td>every cast</td>
+        <td><strong>+10% heavier</strong></td>
+      </tr>
+    </table>
+    <ul>
+      <li><strong>One contest fish per cast</strong>, however many fish the cast catches.</li>
+      <li><strong>Area and level don't matter.</strong> Every area with fishing gives the same weights.</li>
+      <li>Fishing has a <strong>3-minute cooldown</strong>, so the more often you come back to cast, the more chances you get.</li>
+      <li>A random event that happens instead of your catch usually counts as a cast with no fish.</li>
+    </ul>
+
+    <!-- ===== The fish ===== -->
+    <h2>The contest fish</h2>
+    <p>The fish changes every Monday, always in the same order. Each one has its own size, so a "big" perch is a very different
+      weight from a big salmon. This table shows what to expect:</p>
+    <table>
+      <tr><th>Fish</th><th>Typical catch</th><th>8 in 10 fish weigh</th><th>A 1-in-100 fish</th></tr>
+      <tr><td>Pike</td><td>2.50 kg</td><td>1.16–5.39 kg</td><td>10.09 kg</td></tr>
+      <tr><td>Perch</td><td>0.35 kg</td><td>0.18–0.66 kg</td><td>1.12 kg</td></tr>
+      <tr><td>Zander</td><td>1.60 kg</td><td>0.79–3.24 kg</td><td>5.75 kg</td></tr>
+      <tr><td>Bream</td><td>1.20 kg</td><td>0.67–2.14 kg</td><td>3.42 kg</td></tr>
+      <tr><td>Burbot</td><td>1.00 kg</td><td>0.53–1.90 kg</td><td>3.20 kg</td></tr>
+      <tr><td>Whitefish</td><td>0.90 kg</td><td>0.51–1.60 kg</td><td>2.56 kg</td></tr>
+      <tr><td>Grayling</td><td>0.60 kg</td><td>0.36–1.00 kg</td><td>1.52 kg</td></tr>
+      <tr><td>Brown trout</td><td>1.50 kg</td><td>0.74–3.04 kg</td><td>5.39 kg</td></tr>
+      <tr><td>Arctic char</td><td>1.20 kg</td><td>0.63–2.28 kg</td><td>3.84 kg</td></tr>
+      <tr><td>Salmon</td><td>5.00 kg</td><td>2.63–9.49 kg</td><td>16.00 kg</td></tr>
+    </table>
+    <p class="small-note">With the Epic fishing rod, every weight is 10% higher. There's no upper limit: a lucky cast can beat the 1-in-100 weight.</p>
+
+    <h3>Coming up</h3>
+    <table>
+      <tr><th>Week (Monday–Sunday)</th><th>Contest fish</th></tr>
+      <tr><td>14–20 Dec 2026</td><td>Salmon</td></tr>
+      <tr><td>21–27 Dec 2026</td><td>Pike</td></tr>
+      <tr><td>28 Dec 2026 – 3 Jan 2027</td><td>Perch</td></tr>
+      <tr><td>4–10 Jan 2027</td><td>Zander</td></tr>
+      <tr><td>11–17 Jan 2027</td><td>Bream</td></tr>
+      <tr><td>18–24 Jan 2027</td><td>Burbot</td></tr>
+      <tr><td>25–31 Jan 2027</td><td>Whitefish</td></tr>
+      <tr><td>1–7 Feb 2027</td><td>Grayling</td></tr>
+      <tr><td>8–14 Feb 2027</td><td>Brown trout</td></tr>
+      <tr><td>15–21 Feb 2027</td><td>Arctic char</td></tr>
+      <tr><td>22–28 Feb 2027</td><td>Salmon</td></tr>
+    </table>
+
+    <!-- ===== Prizes ===== -->
+    <h2>Prizes</h2>
+    <table>
+      <tr><th>Place</th><th>Prize</th></tr>
+      <tr><td>🥇 1st</td><td><strong>3 prize draws</strong>, the 🏆 <strong>Fishing contest trophy</strong>, and the title <strong>Master Angler</strong> the first time you win</td></tr>
+      <tr><td>🥈 2nd</td><td><strong>2 prize draws</strong></td></tr>
+      <tr><td>🥉 3rd</td><td><strong>1 prize draw</strong></td></tr>
+    </table>
+    <p>If two players have exactly the same weight, the one who needed fewer casts ranks higher.
+      Prizes are put straight into your inventory when the week ends, even if you're not online.</p>
+
+    <h3>The prize draws</h3>
+    <p>Each draw first picks a rarity, then one prize of that rarity at random. Some prizes come from areas further up the road,
+      so a contest win can give you materials long before you reach them.</p>
+    <table>
+      <tr><th>Rarity</th><th>Prize</th><th>Chance per draw</th><th>Normally found</th></tr>
+      <tr><td rowspan="8"><strong>Common</strong><br><small>60% of draws</small></td><td>3 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580865786992529469.png?size=96" alt=""> Salmon</td><td>7.5%</td><td>Rapids · fishing</td></tr>
+      <tr><td>5 × <img class="emo" src="https://cdn.discordapp.com/emojis/1581974558053761085.png?size=96" alt=""> Cloudberry</td><td>7.5%</td><td>Fells · forage</td></tr>
+      <tr><td>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580647328912777377.png?size=96" alt=""> Wolverine claws</td><td>7.5%</td><td>Rocky Wilderness · wolverine</td></tr>
+      <tr><td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580647320490352720.png?size=96" alt=""> Elk antler</td><td>7.5%</td><td>Boglands · elk (rare)</td></tr>
+      <tr><td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1581974562067710112.png?size=96" alt=""> Reindeer antler</td><td>7.5%</td><td>Fells · reindeer (rare)</td></tr>
+      <tr><td>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1581980442230267934.png?size=96" alt=""> Ancient iron</td><td>7.5%</td><td>Fells · fell giant</td></tr>
+      <tr><td>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580894943340400770.png?size=96" alt=""> Naava</td><td>7.5%</td><td>Ancient Forest · forage</td></tr>
+      <tr><td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580894951238144050.png?size=96" alt=""> Bear hide</td><td>7.5%</td><td>Ancient Forest · brown bear</td></tr>
+      <tr><td rowspan="5"><strong>Uncommon</strong><br><small>30% of draws</small></td><td>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580499880894402672.png?size=96" alt=""> Gold</td><td>6%</td><td>Lake District · dredge (rare)</td></tr>
+      <tr><td>3 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580894954954293280.png?size=96" alt=""> Offering silver</td><td>6%</td><td>Ancient Forest · dig, Kalma</td></tr>
+      <tr><td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1582647571619385484.png?size=96" alt=""> Eternal ice</td><td>6%</td><td>Frozen North · frost spirit, chop (rare)</td></tr>
+      <tr><td>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580894945399676978.png?size=96" alt=""> Sudenmarja</td><td>6%</td><td>Ancient Forest · forage (rare)</td></tr>
+      <tr><td>2 × <img class="emo" src="https://cdn.discordapp.com/emojis/1582005782810206299.png?size=96" alt=""> Roseroot</td><td>6%</td><td>Frozen North · forage (rare)</td></tr>
+      <tr><td rowspan="4"><strong>Rare</strong><br><small>9% of draws</small></td><td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580500470051639367.png?size=96" alt=""> Water spirit's pearl</td><td>2.25%</td><td>Lake District · vetehinen (rare)</td></tr>
+      <tr><td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580865759293341706.png?size=96" alt=""> Troll's stone heart</td><td>2.25%</td><td>Rocky Wilderness · troll (rare)</td></tr>
+      <tr><td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580647304019451924.png?size=96" alt=""> Visakoivu</td><td>2.25%</td><td>chopping (very rare)</td></tr>
+      <tr><td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1582005776984178820.png?size=96" alt=""> Frozen amber</td><td>2.25%</td><td>Frozen North · dredge (rare)</td></tr>
+      <tr><td rowspan="1"><strong>Very rare</strong><br><small>1% of draws</small></td><td>1 × <img class="emo" src="https://cdn.discordapp.com/emojis/1580865788766855179.png?size=96" alt=""> Hiisi's horsehair</td><td>1%</td><td>very rare, from mythical creatures</td></tr>
+    </table>
+    <p class="small-note">If two draws give the same prize, you get both amounts.</p>
+
+    <h3>🏆 Fishing contest trophy</h3>
+    <div class="story">Won in the weekly fishing contest. Proof that the big one didn't get away.</div>
+    <p>Every win gives you one more trophy. Trophies stay with you on every journey. The title <strong>Master Angler</strong> comes with your first win.
+      Like every title, it doesn't show by itself: put it on your profile with <code>rtn title master angler</code>.</p>
+
+    <!-- ===== Questions ===== -->
+    <h2>Good to know</h2>
+    <ul>
+      <li><strong>Do I need to sign up?</strong> No. Your first cast of the week enters you.</li>
+      <li><strong>Can I fish in the Hinterlands or the Forest?</strong> No, fishing starts in the Lake District.</li>
+      <li><strong>Is it better to fish in Pohjola than in the Lake District?</strong> No. The contest weights are the same everywhere.</li>
+      <li><strong>Do the fish in my inventory count?</strong> No. Contest fish are only weighed, they don't go in your inventory. Your normal catch is still yours.</li>
+      <li><strong>What if I start a new journey?</strong> Your entry for the week stays, and so do your trophies and titles.</li>
+      <li><strong>Where are the results?</strong> The bot posts them in the announcements channel on Monday, and <code>rtn contest</code> shows last week's winner.</li>
+    </ul>
+    <p>In the game, <code>rtn help contest</code> shows a short version of this page.</p>
+
+    <!-- ===== Previous / next ===== -->
+    <div class="pager">
+      <a href="index.html"><small>← Back</small>Front page</a>
+      <a class="next" href="lake-district.html"><small>Where fishing starts →</small>Lake District</a>
+    </div>
+
+  </main>
+</div>
+
+<!-- Draws the menu. Keep this line at the end of every page. -->
+<script src="nav.js?v=3"></script>
+</body>
+</html>
