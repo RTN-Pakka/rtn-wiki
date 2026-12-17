@@ -9,6 +9,9 @@ const MENU = [
   { heading: "Start", links: [
     ["index.html", "Front page"],
   ]},
+  { heading: "Events", links: [
+    ["christmas.html", "🎅 Christmas"],
+  ]},
   { heading: "The road north", links: [
     ["hinterlands.html", "1 · Hinterlands"],
     ["forest.html", "2 · Forest"],
